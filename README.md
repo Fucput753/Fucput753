@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi all, I'm Fucput753 📝
 
-<!--
-**Fucput753/Fucput753** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst. Just a dev and a terminal.
 
-Here are some ideas to get you started:
+**Toolbox:** C++, Python & Django, TypeScript, Elixir, Zig
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Right now
+
+- 🧪 Exploring Python
+- 📍 Around Canberra, Australia
+
+### A few things about me
+
+- 📍 Based in Canberra, Australia
+- 🌱 Learning Turkish and Greek
+- 🔭 Currently building a data pipeline
+- ⚡ Never far from piano
+
+### Interests
+
+- performance
+- CLI design
+
+---
+
+_Make it work, make it right, make it fast. — Kent Beck_
